@@ -1,3 +1,4 @@
+## Historias de Usuario
 
 1. Yo como usuario deseo registrar una cuenta para poder manejar mi información personal.
 
@@ -20,3 +21,23 @@
 10. Yo como usuario deseo evaluar al EGO y validar sus puntos fuertes para que otros usuarios vean sus puntos fuertes y darle feedback al EGO.
 
 11. Yo como usuario deseo cancelar mi orden en cualquier momento según los términos y condiciones acordados por si cambio de parecer.
+
+## Features
+
+* Sistema de registro: 1, 2
+
+* Modalidades de medición: 3
+
+* Control de peticiones: 4, 11
+
+* Optimizador de búsqueda: 4
+
+* Sistema de notificaciones: 5, 9
+
+* Control de usuarios: 6
+
+* Sistema de comunicación: 7
+
+* Ubicación en tiempo real: 8
+
+* Sistema de calificación: 10
